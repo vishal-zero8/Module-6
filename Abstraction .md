@@ -29,7 +29,46 @@ To create an **abstract class** named `Shape` with an **abstract method** `calcu
 ---
 
 ## 💻 Program
+~~~ Python
+from abc import ABC, abstractmethod
+import math
+
+
+class Shape(ABC):
+    @abstractmethod
+    def calculate_area(self):
+        pass
+
+
+class Rectangle(Shape):
+    def __init__(self, length=5, breadth=3):
+        self.length = length
+        self.breadth = breadth
+
+    def calculate_area(self):
+        return self.length * self.breadth
+
+
+class Circle(Shape):
+    def __init__(self, radius=4):
+        self.radius = radius
+
+    def calculate_area(self):
+        return math.pi * (self.radius ** 2)
+
+
+rect = Rectangle()
+circle = Circle()
+
+print(f"Rectangle Area: {rect.calculate_area():.2f}")
+print(f"Circle Area: {circle.calculate_area():.2f}")
+~~~
 
 ## Output
+~~~ Test
+Rectangle Area: 15.00
+Circle Area: 50.27
+~~~
 
 ## Result
+abc module-la irukkuற ABC matrum @abstractmethod use panni Shape abstract class create pannittu, Rectangle matrum Circle subclasses-la calculate_area() method-ah override panni objects moolama area-va success-ah calculate panni print pannirukkom.
