@@ -71,4 +71,4 @@ Circle Area: 50.27
 ~~~
 
 ## Result
-abc module-la irukkuற ABC matrum @abstractmethod use panni Shape abstract class create pannittu, Rectangle matrum Circle subclasses-la calculate_area() method-ah override panni objects moolama area-va success-ah calculate panni print pannirukkom.
+Python OOP Abstract Class (Shape): Thus, the Python program demonstrating abstraction using ABC and @abstractmethod with Rectangle and Circle subclasses overriding calculate_area() has been executed successfully.
