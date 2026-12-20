@@ -23,7 +23,25 @@ To implement **Encapsulation** in Python by defining a class `Rectangle` with **
 ---
 
 ## 💻 Program
+~~~Python
+class Rectangle:
+    def __init__(self, length=10, breadth=5):
+        self.__length = length
+        self.__breadth = breadth
+
+    def display_dimensions(self):
+        print(f"Length: {self.__length}")
+        print(f"Breadth: {self.__breadth}")
+
+
+rect = Rectangle()
+rect.display_dimensions()
+~~~
 
 ## Output
-
+~~~ Test
+Length: 10
+Breadth: 5
+~~~
 ## Result
+Python OOP Encapsulation (Rectangle): Thus, the Python program demonstrating encapsulation with private variables __length and __breadth accessed inside the Rectangle class has been executed successfully.
